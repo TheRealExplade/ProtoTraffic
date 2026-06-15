@@ -1,0 +1,6 @@
+{
+  "sensor_count": 100,
+  "publish_interval": 1,
+  "mqtt_host": "192.168.56.1",
+  "mqtt_port": 1883
+}
